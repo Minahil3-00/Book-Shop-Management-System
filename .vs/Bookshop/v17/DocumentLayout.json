@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\djz\\source\\repos\\Bookshop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\sales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\customers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\suppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|C:\\Users\\djz\\source\\repos\\Bookshop\\bookshop\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|c:\\users\\djz\\source\\repos\\bookshop\\bookshop\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95550897-43D9-4D42-922E-4EA8A4CDE3D0}|Bookshop\\Bookshop.csproj|solutionrelative:bookshop\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Login.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Login.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Login.cs",
+              "RelativeToolTip": "Bookshop\\Login.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAkwEwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T08:58:45.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Login.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Login.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Login.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T08:58:42.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Form1.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Form1.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Form1.cs",
+              "RelativeToolTip": "Bookshop\\Form1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAASwBUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T08:56:12.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Form1.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Form1.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Form1.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T08:56:09.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Payment.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Payment.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Payment.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Payment.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Payment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T08:16:52.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Home.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Home.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Home.cs",
+              "RelativeToolTip": "Bookshop\\Home.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAASwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T05:45:47.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Home.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Home.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Home.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T05:43:21.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Bill.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Bill.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Bill.cs",
+              "RelativeToolTip": "Bookshop\\Bill.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAUwB0BAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T05:27:11.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bill.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Bill.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Bill.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Bill.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Bill.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T05:27:00.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Customers.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Customers.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Customers.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Customers.cs",
+              "RelativeToolTip": "Bookshop\\Customers.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAIA6wO4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T04:55:15.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Customers.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Customers.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Customers.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Customers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T04:46:44.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Staff.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Staff.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Staff.cs",
+              "RelativeToolTip": "Bookshop\\Staff.cs",
+              "ViewState": "AgIAABoBAAAAAAAAAAAUwDcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T04:32:27.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Staff.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Staff.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Staff.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Staff.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Staff.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T04:32:14.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Suppliers.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Suppliers.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Suppliers.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Suppliers.cs",
+              "RelativeToolTip": "Bookshop\\Suppliers.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAUwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T03:56:10.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Suppliers.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Suppliers.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Suppliers.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Suppliers.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Suppliers.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T03:49:28.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Books.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Books.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Books.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Books.cs",
+              "RelativeToolTip": "Bookshop\\Books.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAlwE8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T17:10:28.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sales.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Sales.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Sales.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Sales.cs",
+              "RelativeToolTip": "Bookshop\\Sales.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAADgv98AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T15:46:49.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Sales.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Sales.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Sales.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Sales.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Sales.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T05:26:07.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Program.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Program.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Program.cs",
+              "RelativeToolTip": "Bookshop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T16:29:35.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Books.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Books.cs",
+              "RelativeDocumentMoniker": "Bookshop\\Books.cs",
+              "ToolTip": "C:\\Users\\djz\\source\\repos\\Bookshop\\Bookshop\\Books.cs [Design]",
+              "RelativeToolTip": "Bookshop\\Books.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-04T04:17:52.759Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
